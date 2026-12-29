@@ -1,90 +1,61 @@
-# 🌍 Galsen Code  
+<a href="https://galsencode.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://galsencode.com/logo/galsen-code-blanc.svg">
+    <img src="https://galsencode.com/logo/galsen-code.svg" alt="Galsen Code" width="260">
+  </picture>
+</a>
 
-## 🚀 Apprends à coder simplement et efficacement  
+## Apprenez, pratiquez, créez
 
-*"Bienvenue sur **Galsen Code**, la plateforme qui démocratise l'apprentissage du code ! Que tu sois un **débutant curieux** ou un **passionné de tech**, ici, tu trouveras toutes les ressources pour maîtriser la programmation et te lancer dans le monde du numérique."*  
+Galsen Code vous forme en français à la programmation, à l'IA, aux données, aux maths et à Linux, avec des cours gratuits et des exemples d'ici : des boutiques de Rufisque, des loyers de Dakar, des prix en francs CFA.
 
----
+**[Commencer sur galsencode.com](https://galsencode.com/cours)**
 
-## 🎯 Notre mission ?  
+## Comment on apprend
 
-```bash
-Rendre la technologie accessible à tous et permettre à chacun de s’épanouir dans le numérique.
-```
+1. **Lisez une leçon courte.** Une idée à la fois, avec un exemple.
+2. **Pratiquez aussitôt.** Un exercice corrigé, dans la page, sans rien installer pour commencer.
+3. **Construisez un projet.** Un résultat concret à montrer.
 
----
+La première leçon de chaque module se lit sans compte.
 
-## 🔧 Stack Technique  
+## Les cours
 
-🚀 **Langages & Outils utilisés :**  
-- **Langages** : Python, JavaScript, Java, C, HTML, CSS...  
-- **Frameworks** : Django, React, Node.js  
-- **Base de données** : MySQL, PostgreSQL  
-- **Autres outils** : Git, Docker, Linux  
+| Cours | Ce que vous apprenez |
+|---|---|
+| [L'IA pour tous](https://galsencode.com/cours/ia-pratique) | Bien demander, vérifier, travailler et créer avec l'IA, sans programmer |
+| [Python](https://galsencode.com/cours/python) | Programmer, de zéro au niveau professionnel |
+| [Sites web avec l'IA](https://galsencode.com/cours/web) | Créer, publier et protéger de vrais sites |
+| [Données avec l'IA](https://galsencode.com/cours/donnees) | Passer du fichier en désordre à la décision |
+| [Machine learning](https://galsencode.com/cours/ia) | Comprendre et construire des modèles |
+| [Linux](https://galsencode.com/cours/linux) | Aller du premier terminal au serveur en ligne |
+| [Maths de la data et de l'IA](https://galsencode.com/cours/maths) | Les maths utiles, expliquées simplement |
+| [Maths avancées](https://galsencode.com/cours/maths-2) | Les maths de ceux qui conçoivent les IA |
+| [Rust](https://galsencode.com/cours/rust) | De zéro à une base solide |
 
-*(Cette liste évoluera en fonction des besoins de la communauté.)*  
+## Les ateliers
 
----
+Quelqu'un vous explique son problème. Vous corrigez le code dans VS Code, ouvert dans le navigateur, et votre travail est vérifié à chaque enregistrement.
 
-## 🛠️ Projets en cours  
+| Atelier | Votre mission |
+|---|---|
+| [La boutique](https://galsencode.com/ateliers/boutique) | Réparer le panier d'une boutique en ligne de Dakar |
+| [La tontine](https://galsencode.com/ateliers/tontine) | Rendre fiables les comptes d'une tontine de Fatick |
+| [Les chiffres du grossiste](https://galsencode.com/ateliers/ventes) | Trouver les chiffres faux avant la réunion à la banque |
+| [Le serveur du lycée](https://galsencode.com/ateliers/serveur) | Rendre sûrs les scripts d'un lycée de Kaolack |
+| [Le modèle trop beau](https://galsencode.com/ateliers/modele) | Démasquer une IA qui promet 99 % de réussite |
+| [Le coffre](https://galsencode.com/ateliers/coffre) | Protéger l'épargne d'un groupement de Louga |
 
-```python
-class GalsenCodeRoadmap:
-    def __init__(self):
-        self.current_projects = [
-            "📚 Création de cours en Python, JavaScript, Java, C, Machine Learning, etc.",
-            "🛠️ Développement d'une plateforme d'apprentissage collaboratif",
-            "📖 Publication d’un eBook sur Python pour les débutants"
-        ]
-        
-    def show_vision(self):
-        print("💡 Objectif : Former toutes les personnes passionnées par la tech, peu importe leur niveau !")
-```
+## Le certificat
 
-🔥 **Vision à long terme :**    
-- Offrir des **formations accessibles et gratuites**.  
-- Aider les membres à **trouver des opportunités professionnelles** grâce à leurs compétences.  
+Le cours Python se termine par un examen de 100 questions. Avec 85 % de bonnes réponses, vous recevez un certificat vérifiable grâce à un QR code.
 
----
+## Notre histoire
 
-## 👀 Rejoins-nous sur nos plateformes  
+Tout commence le 27 janvier 2023, au Sénégal, avec trois constats : les bons cours d'informatique en français sont rares, beaucoup de formations coûtent trop cher, et les jeunes d'Afrique ont besoin de vraies compétences. [Lire la suite](https://galsencode.com/a-propos)
 
-📢 **Suivez Galsen Code sur :**  
+## Nous suivre, nous écrire
 
-[![Discord](https://img.shields.io/badge/-Rejoindre_@galsencode-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/galsencode)  
-[![Telegram](https://img.shields.io/badge/-Rejoindre_@galsencode-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/galsencode)  
-[![YouTube](https://img.shields.io/badge/-Abonne_toi_@galsencode-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@galsencode)  
-[![Instagram](https://img.shields.io/badge/-Suivre_@galsencode-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/galsencode)  
+[YouTube](https://www.youtube.com/@galsencode) · [Telegram](https://t.me/galsencode) · [Instagram](https://www.instagram.com/galsencode) · [TikTok](https://www.tiktok.com/@galsencoder) · [LinkedIn](https://www.linkedin.com/company/galsen-code) · [contact@galsencode.com](mailto:contact@galsencode.com)
 
-💌 **Email professionnel** :  
-[![Email](https://img.shields.io/badge/📩_Contact-galsencode@gmail.com-2FC5D0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:galsencode@gmail.com)  
-
----
-
-## ☕ Soutenir l'initiative  
-
-*Aidez-nous à continuer à fournir des ressources gratuites et accessibles !*  
-
-<a href="https://www.buymeacoffee.com/galsencode"><img src="https://img.buymeacoffee.com/button-api/?text=Offrez-moi un café&emoji=☕&slug=galsencode&button_colour=FFDD00&font_colour=000000&font_family=Comic&outline_colour=000000&coffee_colour=ffffff" /></a>  
-
-*"Chaque contribution finance la création de contenus éducatifs et de nouvelles ressources pour la communauté."*  
-
----
-
-## 📊 Statistiques GitHub  
-
-[![Galsen Code's GitHub stats](https://github-readme-stats.vercel.app/api?username=galsencoder\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/galsencoder/github-readme-stats#responsive-card-theme#gh-dark-mode-only)  
-
----
-## 📝 Philosophie  
-
-> *"Galsen Code n'est pas une simple initiative, c'est un mouvement. Nous sommes la preuve que l'Afrique peut devenir un acteur majeur du numérique."*  
-
-> *"Nous ne suivons pas les tendances, nous les créons."*  
-
-🔥 **Rejoins-nous et bâtissons ensemble l’avenir du numérique en Afrique !**  
-
----
-
-💡 **Tu veux contribuer à Galsen Code ?**  
-📩 Contacte-nous, propose des idées et participe à nos projets open-source !
+Les e-books et les dons paient le site et les prochains cours : [voir les e-books](https://galsencode.com/ebooks) ou [nous soutenir](https://galsencode.com/soutenir).
