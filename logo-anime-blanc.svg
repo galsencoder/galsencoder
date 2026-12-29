@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -190 690 234" width="690" height="234" role="img" aria-label="Galsen Code"><style>
+.logo-lettre{stroke-dasharray:1 1.2}
+.logo-lettre,.balle-avance,.balle-saute,.balle,.logo-chevron{animation:10s var(--t,0s) infinite both}
+.logo-lettre{animation-name:lettre-trace,lettre-rebond}
+.balle-avance{animation-name:balle-avance}.balle-saute{animation-name:balle-saute}.balle{animation-name:balle-forme}.logo-chevron{animation-name:chevron-file}
+@keyframes lettre-trace {
+  0% { stroke-dashoffset: 1.1; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  6%, 95.8% { stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4); }
+  99.1%, 100% { stroke-dashoffset: -1.1; }
+}
+@keyframes lettre-rebond {
+  0% { transform: translateY(0); }
+  1.5% { transform: translateY(13px); }
+  3.6% { transform: translateY(-8px); }
+  5.4% { transform: translateY(3px); }
+  6.9%, 100% { transform: none; }
+}
+@keyframes balle-avance {
+  0% { transform: translateX(-519px); }
+  12.6%, 100% { transform: none; }
+}
+@keyframes balle-saute {
+  0% { transform: translateY(-150px); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6); }
+  1.59% { transform: translateY(-58px); animation-timing-function: cubic-bezier(0.1, 0.5, 0.5, 1); }
+  3.72% { transform: translateY(-139px); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5); }
+  5.85% { transform: translateY(-58px); animation-timing-function: cubic-bezier(0.1, 0.5, 0.5, 1); }
+  7.53% { transform: translateY(-124px); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5); }
+  9.24% { transform: translateY(-58px); animation-timing-function: cubic-bezier(0.1, 0.5, 0.5, 1); }
+  10.65% { transform: translateY(-124px); animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5); }
+  12.6%, 100% { transform: none; }
+}
+@keyframes balle-forme {
+  0% { transform: scale(0); }
+  1.05% { transform: scale(0.52, 0.7); }
+  1.59% { transform: scale(0.76, 0.42); }
+  2.25% { transform: scale(0.52, 0.7); }
+  3.72% { transform: scale(0.6); }
+  5.25% { transform: scale(0.52, 0.7); }
+  5.85% { transform: scale(0.76, 0.42); }
+  6.45% { transform: scale(0.52, 0.7); }
+  7.53% { transform: scale(0.6); }
+  8.7% { transform: scale(0.52, 0.7); }
+  9.24% { transform: scale(0.76, 0.42); }
+  9.84% { transform: scale(0.52, 0.7); }
+  10.65% { transform: scale(0.6); }
+  12.15% { transform: scale(0.5, 0.78); }
+  13.05% { transform: scale(1.32, 0.76); }
+  14.1% { transform: scale(0.88, 1.14); }
+  15.15% { transform: scale(1.06, 0.95); }
+  16.2%, 95.8% { transform: none; animation-timing-function: ease-in; }
+  96.7% { transform: scale(1.14); animation-timing-function: ease-in; }
+  98.5%, 100% { transform: scale(0); }
+}
+@keyframes chevron-file {
+  0%, 13.2% { transform: translateX(-26px) scale(0.3); opacity: 0; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  15% { transform: translateX(9px); opacity: 1; }
+  16.2% { transform: translateX(-4px); }
+  17.4%, 19.8% { transform: none; }
+  20.7% { transform: translateX(8px); }
+  21.9%, 95.2% { transform: none; opacity: 1; animation-timing-function: ease-in; }
+  96.7%, 100% { transform: translateX(24px); opacity: 0; }
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0)"><path class="logo-lettre" pathLength="1" style="--t:0.09s" d="M0 -26A26 26 0 1 1 52 -26A26 26 0 1 1 0 -26ZM52 -52V5A26 26 0 0 1 5 18"/></g><g transform="translate(77 0)"><path class="logo-lettre" pathLength="1" style="--t:0.27s" d="M0 -26A26 26 0 1 1 52 -26A26 26 0 1 1 0 -26ZM52 -52V0"/></g><g transform="translate(158 0)"><path class="logo-lettre" pathLength="1" style="--t:0.47s" d="M0 -88V0"/></g><g transform="translate(183 0)"><path class="logo-lettre" pathLength="1" style="--t:0.53s" d="M35 -42C32 -48.500 26 -52 18 -52C8 -52 2 -46.500 2 -39.500C2 -30.500 10 -28 18.500 -26C28 -23.800 36 -21 36 -12.500C36 -5 29 0 18.500 0C9.500 0 3 -3.500 0 -10"/></g><g transform="translate(240 0)"><path class="logo-lettre" pathLength="1" style="--t:0.67s" d="M1 -26H52A26 26 0 1 0 43.500 -6.600"/></g><g transform="translate(317 0)"><path class="logo-lettre" pathLength="1" style="--t:0.86s" d="M0 -52V0M0 -28A23 24 0 0 1 46 -28V0"/></g><g transform="translate(388 0)"><path class="logo-lettre" pathLength="1" style="--t:1.03s" d="M44.400 -44.400A26 26 0 1 0 44.400 -7.600"/></g><g transform="translate(526 0)"><path class="logo-lettre" pathLength="1" style="--t:1.32s" d="M0 -26A26 26 0 1 1 52 -26A26 26 0 1 1 0 -26ZM52 -88V0"/></g><g transform="translate(603 0)"><path class="logo-lettre" pathLength="1" style="--t:1.46s" d="M1 -26H52A26 26 0 1 0 43.500 -6.600"/></g></g><g transform="translate(479 -26)"><g class="balle-avance"><g class="balle-saute"><g class="balle"><circle r="35" fill="#ff6b0a"/><path class="logo-chevron" d="M-7-14.700 9.100 0-7 14.700" fill="none" stroke="#fff" stroke-width="10.500" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></g></svg>

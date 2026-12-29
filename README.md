@@ -1,7 +1,7 @@
 <a href="https://galsencode.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://galsencode.com/logo/galsen-code-blanc.svg">
-    <img src="https://galsencode.com/logo/galsen-code.svg" alt="Galsen Code" width="260">
+    <source media="(prefers-color-scheme: dark)" srcset="logo-anime-blanc.svg">
+    <img src="logo-anime.svg" alt="Galsen Code" width="320">
   </picture>
 </a>
 
