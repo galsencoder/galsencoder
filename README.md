@@ -1,15 +1,21 @@
-<a href="https://galsencode.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo-anime-blanc.svg">
-    <img src="logo-anime.svg" alt="Galsen Code" width="320">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://galsencode.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="logo-anime-blanc.svg">
+      <img src="logo-anime.svg" alt="Galsen Code" width="440">
+    </picture>
+  </a>
+</p>
 
-## Apprenez, pratiquez, créez
+<h2 align="center">Apprenez, pratiquez, créez</h2>
 
-Galsen Code vous forme en français à la programmation, à l'IA, aux données, aux maths et à Linux, avec des cours gratuits et des exemples d'ici : des boutiques de Rufisque, des loyers de Dakar, des prix en francs CFA.
+<p align="center">
+  Galsen Code vous forme en français à la programmation, à l'IA, aux données, aux maths et à Linux, avec des cours gratuits et des exemples d'ici : des boutiques de Rufisque, des loyers de Dakar, des prix en francs CFA.
+</p>
 
-**[Commencer sur galsencode.com](https://galsencode.com/cours)**
+<p align="center">
+  <a href="https://galsencode.com/cours"><b>Commencer sur galsencode.com</b></a>
+</p>
 
 ## Comment on apprend
 
